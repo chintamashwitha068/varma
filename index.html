@@ -1,0 +1,349 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashwitha | My Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: #10152b;
+            color: #ffffff;
+        }
+
+        header {
+            background: #171e3b;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            color: #c9b6ff;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #9ff5d0;
+        }
+
+        section {
+            padding: 80px 10%;
+        }
+
+        .home {
+            min-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .home h1 {
+            font-size: 52px;
+            margin-bottom: 15px;
+        }
+
+        .home h1 span {
+            color: #c9b6ff;
+        }
+
+        .home p {
+            color: #c5c9d9;
+            font-size: 19px;
+            line-height: 1.8;
+            max-width: 650px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #c9b6ff;
+            color: #10152b;
+            padding: 12px 25px;
+            margin-top: 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            width: fit-content;
+        }
+
+        .btn:hover {
+            background: #9ff5d0;
+        }
+
+        h2 {
+            color: #c9b6ff;
+            font-size: 32px;
+            margin-bottom: 25px;
+        }
+
+        .about p {
+            color: #d0d3e0;
+            line-height: 1.9;
+            font-size: 17px;
+        }
+
+        .skills-container,
+        .project-container,
+        .certificate-container,
+        .memory-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #1c2545;
+            padding: 25px;
+            border-radius: 15px;
+            border: 1px solid #353f63;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+            border-color: #9ff5d0;
+        }
+
+        .card h3 {
+            color: #9ff5d0;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #d0d3e0;
+            line-height: 1.6;
+        }
+
+        .contact p {
+            color: #d0d3e0;
+            line-height: 2;
+        }
+
+        footer {
+            text-align: center;
+            background: #171e3b;
+            padding: 25px;
+            color: #c9b6ff;
+        }
+
+        @media(max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0;
+            }
+
+            .home h1 {
+                font-size: 36px;
+            }
+
+            section {
+                padding: 60px 7%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <div class="logo">Ashwitha.</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#certificates">Certificates</a>
+            <a href="#memories">Memories</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="home" id="home">
+        <h1>Hello, I'm <span>Ashwitha Chintam</span></h1>
+
+        <p>
+            A passionate Computer Science student interested in
+            technology, programming, data analysis and creative
+            web development.
+        </p>
+
+        <a href="#about" class="btn">Explore My Portfolio</a>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <h2>About Me</h2>
+
+        <p>
+            My name is Ashwitha Chintam. I am pursuing B.Tech in
+            Computer Science at Chaitanya Deemed to be University.
+
+            I am interested in learning new technologies,
+            improving my technical skills and developing
+            creative projects. My goal is to build a successful
+            career in the IT industry.
+        </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>My Skills</h2>
+
+        <div class="skills-container">
+
+            <div class="card">
+                <h3>SQL</h3>
+                <p>Database management and querying.</p>
+            </div>
+
+            <div class="card">
+                <h3>Excel</h3>
+                <p>Data organization and analysis.</p>
+            </div>
+
+            <div class="card">
+                <h3>Python</h3>
+                <p>Programming and problem solving.</p>
+            </div>
+
+            <div class="card">
+                <h3>Power BI</h3>
+                <p>Data visualization and dashboards.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <div class="project-container">
+
+            <div class="card">
+                <h3>Personal Portfolio</h3>
+                <p>
+                    A personal website to showcase my skills,
+                    projects, achievements and memories.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Resume Builder App</h3>
+                <p>
+                    A web application designed to help users
+                    create professional resumes easily.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates">
+        <h2>My Certifications</h2>
+
+        <div class="certificate-container">
+
+            <div class="card">
+                <h3>Certification 01</h3>
+                <p>Add your certificate name here.</p>
+            </div>
+
+            <div class="card">
+                <h3>Certification 02</h3>
+                <p>Add your certificate name here.</p>
+            </div>
+
+            <div class="card">
+                <h3>Certification 03</h3>
+                <p>Add your certificate name here.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Memories Section -->
+    <section id="memories">
+        <h2>My Memories</h2>
+
+        <div class="memory-container">
+
+            <div class="card">
+                <h3>College Life</h3>
+                <p>Add your favourite college memories.</p>
+            </div>
+
+            <div class="card">
+                <h3>Achievements</h3>
+                <p>Share your special achievements.</p>
+            </div>
+
+            <div class="card">
+                <h3>Special Moments</h3>
+                <p>Add your favourite moments and photos.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2>Contact Me</h2>
+
+        <p>
+            Interested in connecting with me?
+            Let's work together and learn new things!
+        </p>
+
+        <p>Email: Add your email address</p>
+        <p>College: Chaitanya Deemed to be University</p>
+
+        <a href="mailto:your-email@example.com" class="btn">
+            Send Me an Email
+        </a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Ashwitha Chintam | Personal Portfolio</p>
+        <p>Designed with creativity and passion.</p>
+    </footer>
+
+</body>
+</html>
